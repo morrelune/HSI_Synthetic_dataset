@@ -20,6 +20,8 @@
 
 논문의 서지정보, 연구 방법, 결과 및 그림 출처는 [`docs/PUBLISHED_PAPER_KO.md`](docs/PUBLISHED_PAPER_KO.md)와 [`docs/PUBLISHED_PAPER.md`](docs/PUBLISHED_PAPER.md)에 정리되어 있습니다.
 
+그림의 출처 표시와 재사용 조건은 [`docs/FIGURE_REUSE_KO.md`](docs/FIGURE_REUSE_KO.md)에 정리했습니다.
+
 ## 프로젝트 요약
 
 전면 시점에서 촬영한 HSI 쌍으로부터 물리적인 안개 특성을 추정하고, 파장 의존성을 반영한 3차원 안개 모델을 구성한 뒤, 합성 Hazy–Clean 데이터셋을 생성하여 실제 안개 장면에 대한 일반화 성능을 평가하는 파이프라인입니다.

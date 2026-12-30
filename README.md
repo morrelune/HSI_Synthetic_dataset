@@ -20,6 +20,8 @@ Official DOI: [10.5573/ieie.2026.63.10.29](https://doi.org/10.5573/ieie.2026.63.
 
 The full publication record and the paper figure notes are in [`docs/PUBLISHED_PAPER.md`](docs/PUBLISHED_PAPER.md) and [`docs/PUBLISHED_PAPER_KO.md`](docs/PUBLISHED_PAPER_KO.md).
 
+Figure attribution and reuse conditions are documented in [`docs/FIGURE_REUSE.md`](docs/FIGURE_REUSE.md).
+
 ## Project in one sentence
 
 The pipeline estimates physical haze characteristics from paired front-view HSI observations, builds a wavelength-aware 3D haze model, generates synthetic hazy–clean pairs, and evaluates whether models trained on them generalize to unseen real haze.

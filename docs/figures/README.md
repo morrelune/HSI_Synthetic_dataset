@@ -15,3 +15,6 @@ These files are included as attributed paper reproductions for project
 documentation. Copyright and reuse permissions remain subject to the
 publication's rights holder; consult the official publication before
 redistributing the images outside this repository.
+
+See [`../FIGURE_REUSE.md`](../FIGURE_REUSE.md) for the attribution text and
+the reuse checklist.
