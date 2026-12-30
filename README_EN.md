@@ -1,6 +1,6 @@
 # Synthetic HSI Dehazing Pipeline
 
-**Language:** [English](README.md) · [한국어](README_KO.md)
+**Language:** [한국어](README.md) · [English](README_EN.md)
 
 > Summary of the published paper and its reported figures.
 

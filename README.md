@@ -1,6 +1,6 @@
 # 초분광 안개 합성 및 디헤이징 파이프라인
 
-**언어:** [English](README.md) · [한국어](README_KO.md)
+**언어:** [한국어](README.md) · [English](README_EN.md)
 
 > 출판 논문과 논문에 보고된 그림을 요약한 문서입니다.
 
