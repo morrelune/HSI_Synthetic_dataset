@@ -20,9 +20,15 @@ submission rules](https://www.theieie.org/pages_journal/journal_info.vm) and
 [paper submission guideline](https://www.theieie.org/download/paper_submission_guideline.pdf#page=2)
 also state that copyright-related conditions apply to accepted papers.
 
-For this reason, the final article license and the signed publication or
-copyright agreement are the controlling documents for reuse. The summary above
-is a documentation aid, not a grant of additional rights by this repository.
+The final published PDF reviewed for this project carries the same explicit
+notice on its first page and identifies the article as distributed under the
+Creative Commons Attribution-NonCommercial 3.0 license. In practical terms,
+non-commercial use, distribution, and reproduction with proper attribution are
+covered; commercial use is not covered by that notice.
+
+The signed publication or copyright agreement remains controlling if it adds
+conditions specific to the article. The summary above is a documentation aid,
+not a grant of additional rights by this repository.
 
 ## Attribution to retain
 
@@ -36,9 +42,9 @@ shown separately from this repository.
 
 ## Before reuse outside this repository
 
-1. Confirm the license shown on the final article landing page or PDF.
-2. Check the signed publication/copyright agreement if the reuse is commercial,
-   promotional, or involves redistribution of the image files.
+1. Treat non-commercial use with proper attribution as the documented baseline.
+2. Check the signed publication/copyright agreement for any article-specific
+   condition before commercial, promotional, or redistribution use.
 3. Preserve the paper citation and DOI.
 4. Check whether any third-party element inside a figure has a separate rights
    holder.
